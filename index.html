@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>벌칙 룰렛</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>벌칙 룰렛</h1>
+    <div class="main-container">
+        <div class="roulette-wrapper">
+            <div class="roulette-container">
+                <canvas id="canvas" width="500" height="500"></canvas>
+                <div id="arrow">▼</div>
+            </div>
+            <button id="spinBtn">돌리기</button>
+            <div class="result">
+                <p>결과: <span id="result-text"></span></p>
+            </div>
+        </div>
+        <div class="options-container">
+            <h2>룰렛 항목 관리</h2>
+            <div class="option-input-wrapper">
+                <input type="text" id="optionInput" placeholder="항목을 입력하세요 (예: 커피 사기)">
+                <button id="addBtn">추가</button>
+            </div>
+            <ul id="optionsList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
